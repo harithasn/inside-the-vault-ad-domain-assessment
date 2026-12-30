@@ -1,0 +1,7 @@
+# Local scan artifacts and exports
+*.xml
+*.gnmap
+*.nmap
+*.exe
+*.bin
+*.log
