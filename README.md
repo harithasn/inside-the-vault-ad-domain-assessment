@@ -1,6 +1,6 @@
 # Inside the Vault: Cracking the Code of Corporate Domain Secrets
 
-Course-end cybersecurity capstone project by **Haritha S Nair** (`harithasarachandran@gmail.com`), simulating an authorized Active Directory domain assessment and defensive investigation workflow for **NetSysCorp** (`domain.com`) using **Windows Server 2022**, **Kali Linux**, **Nmap**, **RPC (`rpcclient`)**, **Metasploit Framework (`v6.4.135-dev`)**, **Sysinternals AD Explorer**, **PsTools**, AI-assisted log correlation, and **VirusTotal**.
+Course-end cybersecurity capstone project by **Haritha S Nair** (`nairharithagit@gmail.com`), simulating an authorized Active Directory domain assessment and defensive investigation workflow for **NetSysCorp** (`domain.com`) using **Windows Server 2022**, **Kali Linux**, **Nmap**, **RPC (`rpcclient`)**, **Metasploit Framework (`v6.4.135-dev`)**, **Sysinternals AD Explorer**, **PsTools**, AI-assisted log correlation, and **VirusTotal**.
 
 > **Authorized Lab Scope:** For educational, lab-simulation, and defensive security analysis in isolated environments only. No binary payloads or credentials are included in this repository.
 
